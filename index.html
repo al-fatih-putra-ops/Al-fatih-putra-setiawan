@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<script id="site-loading-init">document.documentElement.classList.add("site-loading");</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  
+  <meta name="description" content="Portofolio Al Fatih Putra Setiawan  -  Software Engineer">
+  
+<meta name="color-scheme" content="dark light">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f1f6ff">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#071126">
+  <title>Al Fatih Putra Setiawan | Portfolio</title>
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script id="theme-bootstrap">
+(function () {
+  try {
+    var media = window.matchMedia("(prefers-color-scheme: light)");
+    var light = media.matches;
+    var root = document.documentElement;
+
+    root.dataset.theme = "system";
+    root.style.colorScheme = light ? "light" : "dark";
+    root.classList.toggle("theme-light", light);
+    root.classList.toggle("theme-dark", !light);
+  } catch (e) {}
+})();
+</script>
+
+<div id="site-loader" role="status" aria-live="polite">
+    <div class="site-loader-content">
+        <div class="site-loader-logo"><img src="assets/LOGOKarir.png" alt="Logo Al Fatih"></div>
+        <div class="site-loader-track"><span></span></div>
+        <p id="site-loader-text">Memuat website...</p>
+    </div>
+</div>
+
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<div class="portfolio-parallax" aria-hidden="true">
+  <div class="parallax-glow glow-blue"></div>
+  <div class="parallax-glow glow-cyan"></div>
+  <div class="parallax-glow glow-purple"></div>
+  <div class="parallax-grid"></div>
+  <div class="parallax-stars stars-one"></div>
+  <div class="parallax-stars stars-two"></div>
+  <div class="parallax-particles"></div>
+  <div class="parallax-orb orb-one"></div>
+  <div class="parallax-orb orb-two"></div>
+</div>
+
+  <header class="site-header">
+    <a class="brand" href="#beranda" aria-label="Al Fatih - Beranda"><span class="brand-mark"><img src="assets/LOGOKarir.png" alt="Logo Al Fatih"></span><span>Al Fatih</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="mainNav">
+      <a class="active" href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#prestasi">Prestasi</a><a href="#proyek">Proyek</a><a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow">HALO, SAYA <span class="wave"><svg class="icon icon-wave" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V5a1.5 1.5 0 0 1 3 0v5-7a1.5 1.5 0 0 1 3 0v7-5a1.5 1.5 0 0 1 3 0v7-3a1.5 1.5 0 0 1 3 0v5c0 4-3 7-7 7h-1c-3 0-5-2-7-5l-3-4a1.5 1.5 0 0 1 2-2z" fill="currentColor" stroke="currentColor" stroke-width=".5"/></svg></span></p>
+        <h1>Al Fatih <span>Putra Setiawan</span></h1>
+        <p class="hero-sub">Saya bisa menjadi <strong class="typed" id="typedText">Penyuka Teknologi</strong><span class="cursor">|</span><br>yang suka membangun solusi Teknologi.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#proyek"><svg class="icon icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Lihat Proyek &amp; Prestasi</a><a class="btn btn-outline" href="#kontak"><svg class="icon icon-mail" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg> Hubungi Saya</a></div>
+        <div class="quick-stats"><div><span class="stat-icon gold"><svg class="icon icon-trophy" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M6 3h12v5a6 6 0 0 1-12 0V3zM6 5H3v3a4 4 0 0 0 4 4M18 5h3v3a4 4 0 0 1-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 5h8v3a4 4 0 0 1-8 0z" fill="currentColor" opacity=".25"/></svg></span><span><b>Terus bertumbuh</b><small>Prestasi &amp; pengalaman</small></span></div><div><span class="stat-icon">&lt;/&gt;</span><span><b>Website</b><small>Proyek nyata</small></span></div><div><span class="stat-icon"><svg class="icon icon-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.5 9.5 23 12l-8.5 2.5L12 23l-2.5-8.5L1 12l8.5-2.5z" fill="currentColor"/></svg></span><span><b>Belajar aktif</b><small>Teknologi &amp; kreativitas</small></span></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit"></div><div class="code-float">&lt; / &gt;</div><div class="spark spark-a"><svg class="icon icon-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.5 9.5 23 12l-8.5 2.5L12 23l-2.5-8.5L1 12l8.5-2.5z" fill="currentColor"/></svg></div><div class="spark spark-b">✧</div>
+        <div class="portrait-frame">
+          <img id="profileImage" src="assets/profileFisik.png" alt="Foto profil Al Fatih" onerror="this.onerror=null;this.src='assets/avatar-fallback.svg';this.classList.add('fallback-image');">
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-wrap section" id="tentang">
+      <div class="about-photo">
+          <img class="profile-digital-image" src="assets/profileDigital.png" alt="Ilustrasi profil digital">
+        </div>
+      <div class="about-text"><p class="section-kicker">KENAL LEBIH DEKAT</p><h2>Tentang <span>Saya</span></h2>
+        <p>Saya memiliki minat besar di bidang teknologi, terutama bidang software engineering, UI &amp; UX desain website, Video &amp; Foto Editing, Desain Grafis, Dan  keamanan siber. Saya senang belajar hal baru, mencoba ide, dan membangun karya yang bisa bermanfaat bagi orang lain.</p>
+        <blockquote>“Terus belajar, terus berkarya,<br> dan memberi manfaat untuk sekitar.”</blockquote>
+      </div>
+      <div class="skills"><p class="section-kicker">YANG SEDANG SAYA KEMBANGKAN</p><h2>Keahlian <span>Saya</span></h2>
+        <div class="skill-box"><h3><span>&lt;/&gt;</span> Hard Skills</h3><ul><li>HTML &amp; CSS</li><li>JavaScript</li><li>PHP &amp; MySQL / MariaDB</li><li>Desain UI &amp; UX website</li><li>Desain Grafis</li><li>Dasar Keamanan Siber</li><li>Video &amp; Foto Editing</li></ul></div>
+        <div class="skill-box"><h3><span><svg class="icon icon-spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 14.5 9.5 23 12l-8.5 2.5L12 23l-2.5-8.5L1 12l8.5-2.5z" fill="currentColor"/></svg></span> Soft Skills</h3><ul><li>Kerja sama tim</li><li>Manajemen waktu</li><li>Komunikasi</li><li>Kreatif &amp; inovatif</li><li>Mau belajar dan menerima masukan</li></ul></div>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="prestasi">
+      <div class="section-heading"><div><p class="section-kicker">PERJALANAN &amp; PENCAPAIAN</p><h2>Prestasi <span>&amp; Pengalaman</span></h2></div><span class="heading-icon"><svg class="icon icon-trophy" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 21h8M12 17v4M6 3h12v5a6 6 0 0 1-12 0V3zM6 5H3v3a4 4 0 0 0 4 4M18 5h3v3a4 4 0 0 1-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 5h8v3a4 4 0 0 1-8 0z" fill="currentColor" opacity=".25"/></svg></span></div>
+      <div class="achievement-grid">
+        <article class="achievement-card achievement-photo-card">
+          <img
+            class="achievement-photo"
+            src="assets/prestasiSD.jpg"
+            alt="Dokumentasi medali dan piala prestasi saat SD"
+            loading="lazy">
+          <div class="achievement-photo-caption">
+            <h3>Menjadi juara kelas urutan ke 3, Lomba mewarnai online, hafalan surat pendek, Medali reaward sekolah.</h3>
+            <p>Dokumentasi medali dan piala yang pernah saya raih.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    
+    <section class="section section-wrap" id="proyek">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">KARYA YANG SAYA BANGUN</p>
+          <h2>Portofolio <span>Proyek</span></h2>
+        </div>
+        <span class="heading-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m8 5-7 7 7 7M16 5l7 7-7 7M14 3l-4 18"
+              fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round"/>
+          </svg>
+        </span>
+      </div>
+
+      <div class="project-carousel-controls" aria-label="Navigasi proyek">
+        <button type="button" class="project-scroll-btn" id="projectScrollLeft" aria-label="Geser proyek ke kiri" title="Proyek sebelumnya"><svg class="project-arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button type="button" class="project-scroll-btn" id="projectScrollRight" aria-label="Geser proyek ke kanan" title="Proyek berikutnya"><svg class="project-arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+      <div class="portfolio-project-grid" id="projectCarousel" tabindex="0" aria-label="Daftar proyek, geser horizontal untuk melihat proyek lainnya">
+
+        <article class="portfolio-project-card">
+          <div class="project-cover cover-space">
+            <img class="project-thumbnail"
+                 src="assets/logoSpaceShooter.png"
+                 alt="Logo Space Shooter Game Website"
+                 loading="lazy">
+          </div>
+          <div class="portfolio-project-info">
+            <h3>Space Shooter Game Website</h3>
+            <p>
+              Game space shooter klasik berbasis web
+              dengan gameplay arcade dan tantangan menghindari Bebatuan Luar Angkasa.
+            </p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-primary small"
+                 href="https://game-space-shooter-2-d.vercel.app"
+                 target="_blank" rel="noopener noreferrer">
+                 Lihat Website ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-project-card">
+          <div class="project-cover cover-sevenfour">
+            <img class="project-thumbnail"
+                 src="assets/logoKelas.png"
+                 alt="Logo Website Kelas VII-4"
+                 loading="lazy">
+          </div>
+          <div class="portfolio-project-info">
+            <h3>Website Kelas VII-4</h3>
+            <p>
+              Website kelas untuk menyajikan informasi,
+              dokumentasi, dan berbagai hal seputar kelas VII-4.
+            </p>
+            <div class="tags">
+              <span>PHP</span><span>MariaDB</span><span>HTML / CSS / JS</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-primary small"
+                 href="https://sevenfour.site.je"
+                 target="_blank" rel="noopener noreferrer">
+                 Lihat Website ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="portfolio-project-card">
+          <div class="project-cover cover-study">
+            <img class="project-thumbnail"
+                 src="assets/logoStudyWeb.jpg"
+                 alt="Logo StudyWEB AFPS"
+                 loading="lazy">
+          </div>
+          <div class="portfolio-project-info">
+            <h3>StudyWEB AFPS</h3>
+            <p>
+              Website belajar yang dirancang untuk membantu
+              memahami materi dan mengerjakan latihan soal secara interaktif.
+            </p>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-primary small"
+                 href="https://studyweb-afps.tiiny.site"
+                 target="_blank" rel="noopener noreferrer">
+                 Lihat Website ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap section" id="kontak">
+      <div><p class="section-kicker">TERHUBUNG &amp; BERKOLABORASI</p><h2>Mari terhubung </h2><p class="contact-desc">Punya ide, masukan, atau ingin melihat karya saya? Silakan kunjungi akun sosial atau hubungi melalui email.</p>
+        <div class="social-grid">
+          <a href="https://github.com/al-fatih-putra-ops" target="_blank" rel="noopener noreferrer"><img class="social-logo" src="assets/githubLogo.svg" alt="GitHub" loading="lazy"><span>GitHub<small>Kode &amp; proyek</small></span></a>
+          <a href="https://www.instagram.com/alfatih_putra184" target="_blank" rel="noopener noreferrer"><img class="social-logo" src="assets/instagramLogo.svg" alt="Instagram" loading="lazy"><span>Instagram<small>Karya &amp; keseharian</small></span></a>
+          <a href="https://youtube.com/@alfatihputrasetiawan-t4u" target="_blank" rel="noopener noreferrer"><img class="social-logo" src="assets/youtubeLogo.svg" alt="YouTube" loading="lazy"><span>YouTube<small>Video &amp; tutorial</small></span></a>
+          <a href="https://www.tiktok.com/@al.fatih.putra.se" target="_blank" rel="noopener noreferrer"><img class="social-logo tiktok-fixed" src="assets/tiktokLogoLight.svg" alt="TikTok" loading="lazy">
+<span>TikTok<small>Konten kreatif</small></span></a></div>
+      </div>
+      <div class="contact-card"><div class="paper-plane">➤</div><h3>Hubungi Saya</h3><p>Untuk pertanyaan, kolaborasi, atau berbagi ide.</p><a class="btn btn-primary" href="mailto:akunbisnis172891@gmail.com"><svg class="icon icon-mail" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg> Kirim Email</a>
+</div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#beranda"><span class="brand-mark"><img src="assets/LOGOKarir.png" alt="Logo Al Fatih"></span><span>Al Fatih</span></a><p>Terus belajar, terus berkarya. <span>Tahun<span id="year"></span></span></p><a href="#beranda" class="back-top">↑ Kembali ke atas</a></footer>
+
+<!-- GSAP SCROLL REVEAL AFTER FULL ASSET LOAD -->
+<script>
+(function () {
+    const loader = document.getElementById("site-loader");
+    const loaderText = document.getElementById("site-loader-text");
+
+    function updateLoading(text) {
+        if (loaderText) loaderText.textContent = text;
+    }
+
+    function waitForImage(img) {
+        if (img.complete && img.naturalWidth > 0) {
+            return img.decode ? img.decode().catch(() => {}) : Promise.resolve();
+        }
+
+        return new Promise(resolve => {
+            img.addEventListener("load", resolve, { once: true });
+            img.addEventListener("error", resolve, { once: true });
+            setTimeout(resolve, 12000);
+        });
+    }
+
+    async function waitForAssets() {
+        updateLoading("Memuat gambar dan aset...");
+
+        const images = Array.from(document.images);
+
+        /* Semua gambar halaman dimuat sebelum loader ditutup */
+        images.forEach(img => {
+            img.loading = "eager";
+            img.fetchPriority = "auto";
+        });
+
+        await Promise.all(images.map(waitForImage));
+
+        updateLoading("Menyiapkan font dan tampilan...");
+
+        if (document.fonts && document.fonts.ready) {
+            await Promise.race([
+                document.fonts.ready,
+                new Promise(resolve => setTimeout(resolve, 8000))
+            ]);
+        }
+
+        await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    }
+
+    async function loadGSAP() {
+        if (!window.gsap) {
+            await new Promise((resolve, reject) => {
+                const s = document.createElement("script");
+                s.src = "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js";
+                s.onload = resolve;
+                s.onerror = reject;
+                document.head.appendChild(s);
+            });
+        }
+
+        if (!window.ScrollTrigger) {
+            await new Promise((resolve, reject) => {
+                const s = document.createElement("script");
+                s.src = "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js";
+                s.onload = resolve;
+                s.onerror = reject;
+                document.head.appendChild(s);
+            });
+        }
+    }
+
+    function setupScrollAnimations() {
+        if (!window.gsap || !window.ScrollTrigger) return;
+
+        const gsap = window.gsap;
+        gsap.registerPlugin(window.ScrollTrigger);
+
+        if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+        const selectors = [
+            ".section-heading",
+            ".section-wrap > *",
+            ".portfolio-project-card",
+            ".social-grid > *",
+            ".achievement-card",
+            ".about-card",
+            ".contact-card",
+            "section h2",
+            "section h3",
+            "section p",
+            "section li",
+            "section img",
+            "section blockquote",
+            "section .btn",
+            "section button"
+        ];
+
+        const elements = [...new Set(document.querySelectorAll(selectors.join(",")))];
+
+        elements.forEach(el => {
+            if (el.dataset.scrollRevealReady) return;
+            if (el.closest("#site-loader, .portfolio-parallax")) return;
+            if (el.closest("script, style, svg")) return;
+
+            /* عناصر الشاشة الأولى تظل ظاهرة بدون انتظار ScrollTrigger */
+            const rect = el.getBoundingClientRect();
+            if (rect.top < window.innerHeight * 0.92 && rect.bottom > 0) return;
+
+            el.dataset.scrollRevealReady = "1";
+
+            gsap.fromTo(el,
+                {
+                    autoAlpha: 0,
+                    y: 28
+                },
+                {
+                    autoAlpha: 1,
+                    y: 0,
+                    duration: 0.65,
+                    ease: "power2.out",
+                    overwrite: "auto",
+                    scrollTrigger: {
+                        trigger: el,
+                        start: "top 88%",
+                        toggleActions: "play reverse play reverse",
+                        invalidateOnRefresh: true
+                    }
+                }
+            );
+        });
+
+        window.ScrollTrigger.refresh();
+    }
+
+    async function startWebsite() {
+        try {
+            await waitForAssets();
+
+            updateLoading("Menyiapkan animasi...");
+
+            try {
+                await loadGSAP();
+            } catch (e) {
+                console.warn("GSAP tidak berhasil dimuat, website tetap dibuka.");
+            }
+
+            setupScrollAnimations();
+
+        } catch (e) {
+            console.warn("Sebagian aset gagal dimuat:", e);
+        } finally {
+            document.documentElement.classList.remove("site-loading");
+
+            if (loader) {
+                loader.classList.add("site-loader-hidden");
+                setTimeout(() => loader.remove(), 700);
+            }
+        }
+    }
+
+    if (document.readyState === "complete") {
+        startWebsite();
+    } else {
+        window.addEventListener("load", startWebsite, { once: true });
+    }
+})();
+</script>
+
+
+<!-- GSAP 15 SCROLL EFFECTS SYSTEM -->
+<script>
+(async function () {
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) return;
+
+    function load(src) {
+        return new Promise((resolve, reject) => {
+            const s = document.createElement("script");
+            s.src = src;
+            s.onload = resolve;
+            s.onerror = reject;
+            document.head.appendChild(s);
+        });
+    }
+
+    try {
+        if (!window.gsap)
+            await load("https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js");
+        if (!window.ScrollTrigger)
+            await load("https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js");
+    } catch (e) {
+        console.warn("GSAP tidak tersedia.");
+        return;
+    }
+
+    const gsap = window.gsap;
+    const ST = window.ScrollTrigger;
+    gsap.registerPlugin(ST);
+
+    const $ = (s, root=document) => [...root.querySelectorAll(s)];
+
+    /* 11. Progress bar membaca halaman */
+    let progress = document.getElementById("gsap-reading-progress");
+    if (!progress) {
+        progress = document.createElement("div");
+        progress.id = "gsap-reading-progress";
+        progress.innerHTML = "<span></span>";
+        document.body.appendChild(progress);
+    }
+
+    gsap.to("#gsap-reading-progress span", {
+        scaleX: 1,
+        ease: "none",
+        scrollTrigger: {
+            trigger: document.documentElement,
+            start: "top top",
+            end: "bottom bottom",
+            scrub: 0.15
+        }
+    });
+
+    /* 1. Fade Up + 2. Stagger */
+    const revealItems = $(
+        "main h1, main h2, main h3, main p, main li, " +
+        "main img, main button, main .btn, main blockquote, " +
+        "main .section-heading, main .quick-stats, main .social-grid, " +
+        "main .achievement-card, main .about-card, main .contact-card"
+    );
+
+    revealItems.forEach(el => {
+        if (el.closest("#site-loader, .portfolio-parallax")) return;
+        if (el.dataset.effect15Reveal) return;
+        el.dataset.effect15Reveal = "1";
+
+        gsap.fromTo(el,
+            { autoAlpha: 0, y: 32 },
+            {
+                autoAlpha: 1,
+                y: 0,
+                duration: 0.65,
+                ease: "power2.out",
+                scrollTrigger: {
+                    trigger: el,
+                    start: "top 88%",
+                    toggleActions: "play reverse play reverse"
+                }
+            }
+        );
+    });
+
+    $(
+        ".portfolio-project-grid, .social-grid, .quick-stats, " +
+        ".achievement-grid, .card-grid"
+    ).forEach(grid => {
+        const children = [...grid.children];
+        if (children.length < 2 || grid.dataset.effect15Stagger) return;
+        grid.dataset.effect15Stagger = "1";
+
+        gsap.fromTo(children,
+            { autoAlpha: 0, y: 24 },
+            {
+                autoAlpha: 1,
+                y: 0,
+                duration: 0.5,
+                stagger: 0.12,
+                ease: "power2.out",
+                scrollTrigger: {
+                    trigger: grid,
+                    start: "top 85%",
+                    toggleActions: "play reverse play reverse"
+                }
+            }
+        );
+    });
+
+    /* 3. Parallax untuk background dekorasi */
+    $(
+        ".ambient, .portfolio-parallax .parallax-glow, " +
+        ".portfolio-parallax .parallax-orb, " +
+        ".portfolio-parallax .parallax-stars"
+    ).forEach(el => {
+        gsap.to(el, {
+            yPercent: -12,
+            ease: "none",
+            scrollTrigger: {
+                trigger: document.body,
+                start: "top top",
+                end: "bottom bottom",
+                scrub: 0.5
+            }
+        });
+    });
+
+    /* 4. Clip Reveal + 5. Zoom In + 6. Blur to Focus */
+    $("main img").forEach(img => {
+        if (img.dataset.effect15Image) return;
+        img.dataset.effect15Image = "1";
+
+        gsap.fromTo(img,
+            {
+                clipPath: "inset(12% 12% 12% 12%)",
+                scale: 1.08,
+                filter: "blur(5px)"
+            },
+            {
+                clipPath: "inset(0% 0% 0% 0%)",
+                scale: 1,
+                filter: "blur(0px)",
+                duration: 1,
+                ease: "power2.out",
+                scrollTrigger: {
+                    trigger: img,
+                    start: "top 90%",
+                    toggleActions: "play reverse play reverse"
+                }
+            }
+        );
+    });
+
+    /* 7. Flip 3D pada kartu */
+    $(
+        ".portfolio-project-card, .achievement-card, " +
+        ".about-card, .contact-card"
+    ).forEach(card => {
+        gsap.fromTo(card,
+            { rotateX: 8, transformPerspective: 900, y: 22 },
+            {
+                rotateX: 0,
+                y: 0,
+                duration: 0.7,
+                ease: "power2.out",
+                scrollTrigger: {
+                    trigger: card,
+                    start: "top 88%",
+                    toggleActions: "play reverse play reverse"
+                }
+            }
+        );
+    });
+
+    /* 8. Text Highlight saat masuk area scroll */
+    $("main h1, main h2, main h3, main p").forEach(el => {
+        if (el.dataset.effect15Highlight) return;
+        el.dataset.effect15Highlight = "1";
+        el.classList.add("gsap-text-highlight");
+
+        gsap.to(el, {
+            backgroundSize: "100% 100%",
+            ease: "none",
+            scrollTrigger: {
+                trigger: el,
+                start: "top 85%",
+                end: "bottom 55%",
+                scrub: 0.3
+            }
+        });
+    });
+
+    /* 9. Counter angka statistik */
+    $(".quick-stats, .stat-number, [data-counter]").forEach(root => {
+        const nodes = root.matches("[data-counter]") ? [root] :
+            [...root.querySelectorAll("[data-counter], .stat-number, strong")];
+
+        nodes.forEach(el => {
+            if (el.dataset.effect15Counter) return;
+            const raw = el.textContent.trim();
+            const match = raw.match(/^([^0-9]*)([0-9][0-9,.]*)(.*)$/);
+            if (!match) return;
+
+            const target = parseFloat(match[2].replace(/,/g, ""));
+            if (!Number.isFinite(target)) return;
+
+            el.dataset.effect15Counter = "1";
+            const prefix = match[1], suffix = match[3];
+
+            ScrollTrigger.create({
+                trigger: el,
+                start: "top 85%",
+                onEnter: () => {
+                    const obj = { value: 0 };
+                    gsap.to(obj, {
+                        value: target,
+                        duration: 1.2,
+                        ease: "power1.out",
+                        onUpdate: () => {
+                            el.textContent = prefix +
+                                Math.round(obj.value).toLocaleString("id-ID") +
+                                suffix;
+                        }
+                    });
+                },
+                onEnterBack: () => {
+                    const obj = { value: 0 };
+                    gsap.to(obj, {
+                        value: target,
+                        duration: 1,
+                        ease: "power1.out",
+                        onUpdate: () => {
+                            el.textContent = prefix +
+                                Math.round(obj.value).toLocaleString("id-ID") +
+                                suffix;
+                        }
+                    });
+                }
+            });
+        });
+    });
+
+    /* 10. Line Draw SVG */
+    $("main svg path").forEach(path => {
+        try {
+            const length = path.getTotalLength();
+            if (!length || length > 3000) return;
+            path.style.strokeDasharray = length;
+            path.style.strokeDashoffset = length;
+
+            gsap.to(path, {
+                strokeDashoffset: 0,
+                duration: 1,
+                ease: "power1.out",
+                scrollTrigger: {
+                    trigger: path.closest("svg"),
+                    start: "top 85%",
+                    toggleActions: "play reverse play reverse"
+                }
+            });
+        } catch (e) {}
+    });
+
+    /* 12. Sticky Pin untuk judul section */
+    if (innerWidth > 900) {
+        $("section .section-heading").forEach(heading => {
+            const section = heading.closest("section");
+            if (!section || section.offsetHeight < innerHeight * 1.4) return;
+
+            ST.create({
+                trigger: heading,
+                start: "top 80px",
+                endTrigger: section,
+                end: "bottom 160px",
+                pin: false
+            });
+        });
+    }
+
+    /* 13. Horizontal Scroll untuk section khusus */
+    $(".horizontal-scroll-section").forEach(section => {
+        const track = section.querySelector(".horizontal-track");
+        if (!track) return;
+
+        gsap.to(track, {
+            x: () => -(track.scrollWidth - section.clientWidth),
+            ease: "none",
+            scrollTrigger: {
+                trigger: section,
+                start: "top top",
+                end: () => "+=" + track.scrollWidth,
+                scrub: 0.5,
+                pin: true,
+                invalidateOnRefresh: true
+            }
+        });
+    });
+
+    /* 14. Card Stack pada section khusus */
+    $(".card-stack").forEach(stack => {
+        const cards = [...stack.children];
+        cards.forEach((card, i) => {
+            gsap.to(card, {
+                scale: 1 - i * 0.035,
+                y: i * -12,
+                scrollTrigger: {
+                    trigger: card,
+                    start: "top 35%",
+                    end: "bottom 15%",
+                    scrub: 0.3,
+                    pin: i !== cards.length - 1,
+                    pinSpacing: false
+                }
+            });
+        });
+    });
+
+    /* 15. Color Shift antar section */
+    $("main section").forEach((section, i) => {
+        const colors = [
+            "#050816", "#071326", "#0a1025",
+            "#071a28", "#101027", "#071521"
+        ];
+
+        ScrollTrigger.create({
+            trigger: section,
+            start: "top 65%",
+            end: "bottom 35%",
+            onEnter: () => gsap.to(document.body, {
+                backgroundColor: colors[i % colors.length],
+                duration: 0.6,
+                overwrite: "auto"
+            }),
+            onEnterBack: () => gsap.to(document.body, {
+                backgroundColor: colors[i % colors.length],
+                duration: 0.6,
+                overwrite: "auto"
+            })
+        });
+    });
+
+    ST.refresh();
+    console.log("15 efek GSAP + ScrollTrigger berhasil diaktifkan.");
+})();
+</script>
+
+<!-- PROJECT ARROW GSAP COMPATIBILITY FIX -->
+
+<!-- PROJECT ARROW GSAP COMPATIBILITY FIX -->
+<script>
+(function () {
+    function initProjectArrowFix() {
+        const rail = document.getElementById("projectCarousel");
+        const left = document.getElementById("projectScrollLeft");
+        const right = document.getElementById("projectScrollRight");
+
+        if (!rail || !left || !right) {
+            console.warn("Carousel proyek atau tombol panah tidak ditemukan.");
+            return;
+        }
+
+        function getCards() {
+            return Array.from(rail.querySelectorAll(".portfolio-project-card"));
+        }
+
+        function getCurrentIndex() {
+            const cards = getCards();
+            if (!cards.length) return 0;
+
+            const railRect = rail.getBoundingClientRect();
+            let nearest = 0;
+            let distance = Infinity;
+
+            cards.forEach((card, i) => {
+                const rect = card.getBoundingClientRect();
+                const d = Math.abs(rect.left - railRect.left);
+                if (d < distance) {
+                    distance = d;
+                    nearest = i;
+                }
+            });
+
+            return nearest;
+        }
+
+        function moveToIndex(index) {
+            const cards = getCards();
+            if (!cards.length) return;
+
+            index = (index + cards.length) % cards.length;
+            const card = cards[index];
+
+            const target = Math.max(0,
+                card.offsetLeft - rail.offsetLeft
+            );
+
+            if (window.gsap) {
+                window.gsap.killTweensOf(rail, "scrollLeft");
+                window.gsap.to(rail, {
+                    scrollLeft: target,
+                    duration: 0.65,
+                    ease: "power2.inOut",
+                    overwrite: true,
+                    onComplete: function () {
+                        if (window.ScrollTrigger) {
+                            window.ScrollTrigger.update();
+                        }
+                    }
+                });
+            } else {
+                rail.scrollTo({
+                    left: target,
+                    behavior: "smooth"
+                });
+            }
+        }
+
+        function handleArrow(event) {
+            const button = event.target.closest(
+                "#projectScrollLeft, #projectScrollRight"
+            );
+
+            if (!button) return;
+
+            event.preventDefault();
+            event.stopPropagation();
+            event.stopImmediatePropagation();
+
+            const index = getCurrentIndex();
+            moveToIndex(index + (
+                button.id === "projectScrollRight" ? 1 : -1
+            ));
+        }
+
+        /* Capture agar handler lama tidak mengambil klik lebih dulu */
+        document.addEventListener("click", handleArrow, true);
+
+        /* Pastikan tombol bisa diklik dan tidak tertutup dekorasi */
+        [left, right].forEach(button => {
+            button.disabled = false;
+            button.style.pointerEvents = "auto";
+            button.style.position = "relative";
+            button.style.zIndex = "100";
+        });
+
+        rail.style.pointerEvents = "auto";
+        rail.style.scrollBehavior = "auto";
+
+        console.log("Project carousel arrows: GSAP-compatible mode active.");
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initProjectArrowFix);
+    } else {
+        initProjectArrowFix();
+    }
+})();
+</script>
+
+  <script src="app.js" defer></script>
+
+</body>
+</html>
