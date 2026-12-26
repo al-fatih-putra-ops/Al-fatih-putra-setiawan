@@ -1,78 +1,160 @@
-✨ Personal Portfolio — Fatih
+✦ FATIH — PERSONAL PORTFOLIO
 
 <p align="center">
-  <img src="assets/LOGOKarir.png" width="100" alt="Logo Fatih">
-</p><h3 align="center">Personal Portfolio Website</h3><p align="center">
-  Website portofolio pribadi untuk menampilkan proyek digital, perjalanan belajar, kreativitas, dan karya yang telah dikembangkan.
+  <img src="assets/LOGOKarir.png" width="110" alt="Fatih Portfolio Logo">
+</p><h3 align="center">A Digital Space for Creativity, Code & Innovation</h3><p align="center">
+  Personal portfolio showcasing digital projects, creative work, achievements, and continuous growth in technology.
 </p><p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/Responsive-Design-8A2BE2?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Status-Active-00C853?style=flat-square">
+  <img src="https://img.shields.io/badge/HTML5-Markup-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-Styling-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-Interactive-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/Responsive-Multi--Device-8A2BE2?style=flat-square">
+</p><p align="center">
+  <a href="#overview">Overview</a> •
+  <a href="#features">Features</a> •
+  <a href="#architecture">Architecture</a> •
+  <a href="#technology">Technology</a> •
+  <a href="#roadmap">Roadmap</a>
 </p>---
 
-🚀 Tentang Proyek
+◈ Overview
 
-Personal Portfolio adalah website yang dirancang untuk menjadi ruang digital dalam menampilkan karya, proyek, pengalaman, serta perkembangan di bidang teknologi dan kreativitas.
+Fatih Personal Portfolio is a modern digital portfolio designed to showcase projects, achievements, creative experiments, and personal development in web technology.
 
-Website ini menggabungkan tampilan modern, desain interaktif, dan pengalaman pengguna yang responsif agar dapat diakses dengan nyaman melalui berbagai ukuran layar.
+Built with a focus on visual identity, responsive layouts, and interactive experiences, this portfolio serves as a central hub for exploring my work and development journey.
 
-🌟 Fitur
+«A personal digital space where ideas become interfaces, experiments become projects, and learning becomes progress.»
 
-- 🎨 Desain modern dengan tampilan elegan
-- 📱 Responsif untuk perangkat mobile, tablet, dan desktop
-- 💻 Showcase proyek digital dan website
-- 🏆 Bagian prestasi dan pengalaman
-- 👨‍💻 Profil dan informasi tentang pengembang
-- 🌐 Tautan media sosial dan kontak email
-- ✨ Animasi serta efek visual interaktif
-- 🧭 Navigasi antarbagian yang praktis
+◈ Features
 
-🛠️ Teknologi
+🎨 Visual Experience
 
-Teknologi| Kegunaan
-HTML5| Struktur halaman
-CSS3| Desain, layout, dan responsivitas
-JavaScript| Interaksi dan fitur dinamis
-GSAP| Animasi dan efek visual
+- Modern and elegant interface
+- Dark-themed visual identity
+- Glassmorphism-inspired UI components
+- Carefully designed typography and spacing
+- Smooth scrolling and subtle motion effects
+- Interactive visual elements
 
-📂 Struktur Proyek
+📱 Responsive Design
 
-portfolio/
+- Desktop-first and mobile-friendly layouts
+- Adaptive content positioning
+- Flexible grids and component sizing
+- Responsive navigation
+- Optimized layouts for different viewport widths
+
+💻 Project Showcase
+
+- Interactive horizontal project carousel
+- Project thumbnails and descriptions
+- Technology tags for each project
+- Direct links to live projects
+- Dedicated showcase for digital creations
+
+🧑‍💻 Personal Profile
+
+- Personal introduction
+- Skills and learning interests
+- Achievement showcase
+- Creative and technical experience
+- Social media and email contact section
+
+⚡ Performance & Accessibility
+
+- Lightweight native web technologies
+- Lazy-loaded images where appropriate
+- Semantic HTML structure
+- Accessible navigation labels
+- Reduced-motion support
+- Progressive enhancement
+
+◈ Architecture
+
+fatih-portfolio/
+│
 ├── index.html
 ├── style.css
 ├── app.js
+├── README.md
+│
 ├── assets/
 │   ├── images/
+│   │   ├── profile/
+│   │   ├── projects/
+│   │   └── achievements/
+│   │
 │   ├── icons/
-│   └── ...
-└── README.md
+│   │   ├── github/
+│   │   ├── instagram/
+│   │   └── youtube/
+│   │
+│   ├── branding/
+│   │   ├── logo/
+│   │   └── favicon/
+│   │
+│   └── media/
+│
+└── projects/
+    └── project-pages/
 
-Struktur di atas merupakan gambaran umum; susunan folder aset dapat berbeda sesuai implementasi proyek.
+<sub>Architecture overview. Folder names may differ from the actual repository structure.</sub>
 
-🌍 Demo
+◈ Technology Stack
 
-🔗 "Kunjungi Website Portofolio" (https://portfolio-al-fatih-putra-setiawan.vercel.app)
+Technology| Purpose
+HTML5| Semantic structure and content
+CSS3| Styling, layouts, responsive UI
+JavaScript| Interaction and dynamic behavior
+GSAP| Motion design and scroll animation
+SVG| Scalable icons and visual elements
 
-📸 Preview
+◈ Design Principles
+
+- Responsive First — Layouts adapt to different screen sizes.
+- Minimal but Expressive — Visual clarity without unnecessary clutter.
+- Performance Conscious — Prioritize smooth interactions and efficient rendering.
+- Accessible by Design — Clear structure, readable content, and keyboard-friendly navigation.
+- Maintainable Code — Keep project components organized and easy to improve.
+
+◈ Roadmap
+
+- [x] Personal profile and introduction
+- [x] Project showcase
+- [x] Achievement section
+- [x] Social media integration
+- [x] Responsive layout foundation
+- [x] Interactive navigation
+- [ ] Advanced project filtering
+- [ ] Dedicated project detail pages
+- [ ] Enhanced accessibility audit
+- [ ] Performance optimization
+- [ ] More interactive visual experiences
+
+◈ Live Preview
 
 <p align="center">
-  <i>Website ini menampilkan profil, prestasi, dan berbagai proyek digital dalam satu halaman portofolio.</i>
-</p>👨‍💻 Developer
-
-Fatih
-
-Web Development • UI/UX • Digital Creativity
-
-📬 Kontak
-
-- GitHub: "@al-fatih-putra-ops" (https://github.com/al-fatih-putra-ops)
-- Instagram: "@alfatih_putra184" (https://www.instagram.com/alfatih_putra184)
-
----
+  <a href="https://portfolio-al-fatih-putra-setiawan.vercel.app">
+    <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-Visit_Website-7C3AED?style=for-the-badge">
+  </a>
+</p>◈ Developer
 
 <p align="center">
-  <b>Built with curiosity, creativity, and continuous learning.</b>
+  <b>Fatih</b>
   <br>
-  ⭐ Jika kamu menyukai proyek ini, jangan lupa beri star pada repository!
+  Web Development · UI/UX · Digital Creativity
+  <br><br>
+  <a href="https://github.com/al-fatih-putra-ops">
+    <img src="https://img.shields.io/badge/GitHub-al--fatih--putra--ops-181717?style=for-the-badge&logo=github">
+  </a>
+  <a href="https://www.instagram.com/alfatih_putra184">
+    <img src="https://img.shields.io/badge/Instagram-alfatih__putra184-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
+  </a>
+</p>---
+
+<p align="center">
+  <b>Designed to evolve. Built to create. Driven by curiosity.</b>
+  <br>
+  <sub>© Fatih — Personal Portfolio</sub>
 </p>
