@@ -1,4 +1,4 @@
-✦ FATIH — PERSONAL PORTFOLIO
+✦ Fatih — Personal Portfolio
 
 <p align="center">
   <img src="assets/LOGOKarir.png" width="110" alt="Fatih Portfolio Logo">
@@ -14,7 +14,8 @@
   <a href="#overview">Overview</a> •
   <a href="#features">Features</a> •
   <a href="#architecture">Architecture</a> •
-  <a href="#technology">Technology</a> •
+  <a href="#technology-stack">Technology</a> •
+  <a href="#getting-started">Getting Started</a> •
   <a href="#roadmap">Roadmap</a>
 </p>---
 
@@ -34,16 +35,16 @@ Built with a focus on visual identity, responsive layouts, and interactive exper
 - Dark-themed visual identity
 - Glassmorphism-inspired UI components
 - Carefully designed typography and spacing
-- Smooth scrolling and subtle motion effects
+- Smooth scrolling and visual effects
 - Interactive visual elements
 
 📱 Responsive Design
 
-- Desktop-first and mobile-friendly layouts
-- Adaptive content positioning
+- Adaptive layouts for desktop, tablet, and mobile
 - Flexible grids and component sizing
 - Responsive navigation
-- Optimized layouts for different viewport widths
+- Content positioning based on viewport size
+- Mobile-friendly interaction patterns
 
 💻 Project Showcase
 
@@ -51,74 +52,101 @@ Built with a focus on visual identity, responsive layouts, and interactive exper
 - Project thumbnails and descriptions
 - Technology tags for each project
 - Direct links to live projects
-- Dedicated showcase for digital creations
+- Digital project showcase
 
-🧑‍💻 Personal Profile
+👨‍💻 Personal Profile
 
 - Personal introduction
 - Skills and learning interests
 - Achievement showcase
-- Creative and technical experience
+- Technical and creative experience
 - Social media and email contact section
 
 ⚡ Performance & Accessibility
 
-- Lightweight native web technologies
-- Lazy-loaded images where appropriate
+- Native HTML, CSS, and JavaScript foundation
 - Semantic HTML structure
+- Lazy loading for selected images
 - Accessible navigation labels
 - Reduced-motion support
-- Progressive enhancement
+- Performance-conscious visual effects
 
 ◈ Architecture
 
 fatih-portfolio/
-│
 ├── index.html
 ├── style.css
 ├── app.js
 ├── README.md
 │
 ├── assets/
-│   ├── images/
-│   │   ├── profile/
-│   │   ├── projects/
-│   │   └── achievements/
-│   │
-│   ├── icons/
-│   │   ├── github/
-│   │   ├── instagram/
-│   │   └── youtube/
-│   │
-│   ├── branding/
-│   │   ├── logo/
-│   │   └── favicon/
-│   │
-│   └── media/
+│   ├── LOGOKarir.png
+│   ├── profileFisik.png
+│   ├── profileDigital.png
+│   ├── avatar-fallback.svg
+│   ├── prestasiSD.jpg
+│   ├── githubLogo.svg
+│   ├── instagramLogo.svg
+│   ├── youtubeLogo.svg
+│   ├── tiktokLogoLight.svg
+│   ├── logoSpaceShooter.png
+│   └── logoStudyWeb.jpg
 │
 └── projects/
-    └── project-pages/
+    └── space-shooter.html
 
-<sub>Architecture overview. Folder names may differ from the actual repository structure.</sub>
+<sub>Struktur di atas merupakan gambaran umum. Sesuaikan dengan isi repository sebenarnya.</sub>
 
 ◈ Technology Stack
 
 Technology| Purpose
 HTML5| Semantic structure and content
-CSS3| Styling, layouts, responsive UI
+CSS3| Styling, layouts, and responsive UI
 JavaScript| Interaction and dynamic behavior
-GSAP| Motion design and scroll animation
+GSAP| Animation and scroll effects
 SVG| Scalable icons and visual elements
 
 ◈ Design Principles
 
-- Responsive First — Layouts adapt to different screen sizes.
+- Responsive First — Layout adapts to different screen sizes.
 - Minimal but Expressive — Visual clarity without unnecessary clutter.
 - Performance Conscious — Prioritize smooth interactions and efficient rendering.
 - Accessible by Design — Clear structure, readable content, and keyboard-friendly navigation.
 - Maintainable Code — Keep project components organized and easy to improve.
 
-◈ Roadmap
+◈ Getting Started
+
+Requirements
+
+- A modern web browser
+- Git
+- Visual Studio Code or another code editor
+- Live Server extension (optional)
+
+Installation
+
+Clone this repository:
+
+git clone https://github.com/al-fatih-putra-ops/portofolio_al_fatih_putra_setiawan.git
+
+Open the project directory:
+
+cd portofolio_al_fatih_putra_setiawan
+
+Run the website:
+
+- Open "index.html" directly in your browser.
+- Or use the Live Server extension in Visual Studio Code.
+
+No backend installation is required for the static portfolio website.
+
+◈ Live Preview
+
+<p align="center">
+  <a href="https://portfolio-al-fatih-putra-setiawan.vercel.app">
+    <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-Visit_Website-7C3AED?style=for-the-badge">
+  </a>
+</p>◈ Roadmap
 
 - [x] Personal profile and introduction
 - [x] Project showcase
@@ -130,15 +158,9 @@ SVG| Scalable icons and visual elements
 - [ ] Dedicated project detail pages
 - [ ] Enhanced accessibility audit
 - [ ] Performance optimization
-- [ ] More interactive visual experiences
+- [ ] Additional interactive experiences
 
-◈ Live Preview
-
-<p align="center">
-  <a href="https://portfolio-al-fatih-putra-setiawan.vercel.app">
-    <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-Visit_Website-7C3AED?style=for-the-badge">
-  </a>
-</p>◈ Developer
+◈ Developer
 
 <p align="center">
   <b>Fatih</b>
